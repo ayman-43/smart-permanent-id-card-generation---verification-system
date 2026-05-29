@@ -1,0 +1,388 @@
+{
+  "admins": [
+    {
+      "id": "admin-1",
+      "username": "admin",
+      "passwordHash": "019cc486eeede1fb06dee24c7d1fdd112cc801efbd9b0abc9b1ff47cd641647f79f7c5905893c3f08a25e022bfdd18f9fba9a1863e61b3f996889b180c215cba"
+    }
+  ],
+  "students": [
+    {
+      "id": "std-1",
+      "usn": "RVN26CS001",
+      "fullName": "Sarah Connor",
+      "department": "Computer Science & Engineering",
+      "role": "student",
+      "email": "sarah.connor@edu.in",
+      "phone": "+91 9876543210",
+      "photoPath": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "studentSignaturePath": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"150\" height=\"60\" viewBox=\"0 0 150 60\"><path d=\"M 15 35 C 35 15, 45, 45, 65 30 C 75 15, 95 50, 115 25 C 125 15, 135 30, 140 25\" fill=\"none\" stroke=\"%231e3a8a\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "qrPath": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOoAAADqCAYAAACslNlOAAAAAklEQVR4AewaftIAAAjISURBVO3BQQ4bupIEwUpC979yjjHr9oIABbXfrwj8I1W12klVrXdSVeudVNV6J1W13klVrffJXwD5F6i5AWSiZgJkouYGkImaCZAbal4AckPNC0BuqLkB5F+gZnJSVeudVNV6J1W13klVrXdSVet9cknNLwD5BTUTIC8AmaiZAJkAuaHmhpobQCZqbqiZAJmouaHmF4DcOKmq9U6qar2TqlrvpKrWO6mq9T55BMgLal4AMlEzATJRM1HzC2omQCZqJkBuAHkByL8AyAtqXjipqvVOqmq9k6pa76Sq1jupqvU++R8DZKJmAmSi5gaQF9RM1NxQcwPIRM0LQCZAJmr+l5xU1XonVbXeSVWtd1JV651U1Xqf/Eep2UTNBMhEzQ0gL6j5BTU3gEzU/BedVNV6J1W13klVrXdSVeudVNV6nzyi5l8A5IaaF4C8AGSi5gUgEzUTIBM1LwCZqPkmNZucVNV6J1W13klVrXdSVeudVNV6n1wC8i8AMlEzAXIDyETNDTUTIBM1EyATNRMgEzUTIBM1EyATNRMgEzUTIBM1N4D8C06qar2TqlrvpKrWO6mq9U6qar1P/kLNv0zNBMhEzQTIRM03qfkFIBM1LwCZqJkAeUHNv+ykqtY7qar1TqpqvZOqWu+kqtb75MuA3FAzAXJDzQ0gN4BM1EzUTID8gpoJkAmQG2omQP5lQG6oeeGkqtY7qar1TqpqvZOqWu+kqtbDP3IByA01EyA31EyAvKDmm4BM1NwAMlEzATJRcwPIC2q+CcgNNRMgEzUTIBM1L5xU1XonVbXeSVWtd1JV651U1Xr4RwZAJmp+AcgLaiZAJmpeAHJDzQTIDTUTIBM1EyC/oOYGkF9QMwFyQ83kpKrWO6mq9U6qar2TqlrvpKrW++QSkImaCZCJmhtqXgAyUTMBMlEzATJR84KaX1AzATJR8wKQiZoX1LwAZKLmhZOqWu+kqtY7qar1TqpqvZOqWu+TS2omQL4JyETNLwCZqJkAmaiZAJmomQCZqLkB5IaaG0BuqJkA+SYg3wRkomZyUlXrnVTVeidVtd5JVa13UlXr4R8ZAHlBzS8Amai5AWSi5gaQG2puALmh5gaQG2omQF5Q8wKQiZobQG6ouXFSVeudVNV6J1W13klVrXdSVevhH3kAyETNBMhEzQTIRM0NIBM1N4BM1NwAMlEzATJRcwPIDTUvAJmouQHkhpobQH5BzeSkqtY7qar1TqpqvZOqWu+kqtbDP/IAkG9S8wKQ/yVqbgCZqPkmIN+kZgJkEzWTk6pa76Sq1jupqvVOqmq9k6pa75O/ADJRM1FzA8gNIBM136RmAmSiZgLkhpoJkImaCZCJmheATNRMgEzU/IKaF4B800lVrXdSVeudVNV6J1W13klVrYd/5AKQiZobQG6ouQHkhpoXgEzU3ADyTWq+CchEzQ0g/0VqbpxU1XonVbXeSVWtd1JV651U1Xqf/AWQG0Amal4AMlEzUTMB8gKQiZpvUnMDyA0gL6iZAJmo+QU1N4BM1NwAMlEzOamq9U6qar2TqlrvpKrWO6mq9T75ETW/oOZfoOYGkImaG2omQG4AuQFkouYXgEzU/MJJVa13UlXrnVTVeidVtd5JVa33yV+oeQHIRM0EyAtqbgC5oeabgEzUTNRMgEzUTIC8oGYCZKJmAuSGmgmQiZobQCZqJkBeOKmq9U6qar2TqlrvpKrWO6mq9T75MjUvqJkAmQCZqLmhZgLkBTU3gGyiZgLkm9S8AOQFIBM1EyA3TqpqvZOqWu+kqtY7qar1TqpqvU8uAbmhZgJkomYCZKJmAmQCZKJmAmSi5gaQF9RMgEzUfBOQiZoJkBtqJkAmaiZqbgB5AcgLJ1W13klVrXdSVeudVNV6J1W13ieX1NwA8oKaCZCJmgmQG2omQCZqJmp+AcgNNRMgEzXfBGSiZgJkomYCZKLmBSAvnFTVeidVtd5JVa13UlXrnVTVep/8BZCJmgmQG2puAJmomQC5AWSi5gUgEzU3gGwCZBM1LwCZqJkA+aaTqlrvpKrWO6mq9U6qar2Tqlrvk0tAJmomQG4AmaiZAJmouQFkAuQFNRMgEzUTIDfUTIC8oOYGkAmQiZoXgEzU3AAyUTMB8sJJVa13UlXrnVTVeidVtd5JVa2Hf2QA5AU1EyDfpGYCZKJmAmSiZgLkhpoXgHyTmgmQF9RMgEzU3ADyL1AzOamq9U6qar2TqlrvpKrWO6mq9T65pGYCZALkhpoXgEzUTIBM1PwCkImaiZoJkBtqJkBuqJkAuaFmAmSi5gU1N4BM1LxwUlXrnVTVeidVtd5JVa13UlXr4R8ZAJmoeQHIC2puAJmomQC5oeYGkImaG0Aman4ByETNBMi/TM0NIBM1k5OqWu+kqtY7qar1TqpqvZOqWg//yH8QkG9SMwHyC2q+CcgNNS8AuaHmBSAvqHnhpKrWO6mq9U6qar2TqlrvpKrW++QvgPwL1NxQMwEyUfOCml8AckPNRM0vqJkAuQFkouabgEzU3DipqvVOqmq9k6pa76Sq1jupqvU+uaTmF4DcUPMCkBeAvKBmAmSi5gaQiZobQG6omQB5Qc03qZkAeeGkqtY7qar1TqpqvZOqWu+kqtb75BEgL6h5AcgNNTeAvKBmAuSbgEzUvKDmBpCJmgmQCZBvUvMCkImayUlVrXdSVeudVNV6J1W13klVrfdJ/T8gEzUTNS8A2QTIDTUTIC8AuaHmm4BM1EzUTIDcOKmq9U6qar2TqlrvpKrWO6mq9T75j1LzTUC+Sc0EyDepmQCZAJmouQFkouYFIN8E5JtOqmq9k6pa76Sq1jupqvVOqmq9Tx5R8y8DckPNC0AmQF4AMlEzAfICkImaiZobQF5QMwFyQ80EyAsnVbXeSVWtd1JV651U1XonVbXeJ5eAVALkm9TcADJR8wtqJkD+i4BM1EyA3DipqvVOqmq9k6pa76Sq1jupqvXwj1TVaidVtd5JVa13UlXrnVTVeidVtd7/ASIq0Aaiq79yAAAAAElFTkSuQmCC",
+      "status": "Approved",
+      "createdAt": "2026-05-26T06:40:54.755Z",
+      "address": "#12, 1st Cross, Vidyaranyapuram, Mysuru - 570008",
+      "qrTargetUrl": "http://127.0.0.1:3000/verify/RVN26CS001"
+    },
+    {
+      "id": "std-2",
+      "usn": "RVN26CS002",
+      "fullName": "Dr. Robert Vance",
+      "department": "Mechanical Engineering",
+      "role": "faculty",
+      "email": "robert.vance@edu.in",
+      "phone": "+91 9876543211",
+      "photoPath": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+      "studentSignaturePath": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"150\" height=\"60\" viewBox=\"0 0 150 60\"><path d=\"M 20 40 C 30 20, 50 15, 60 35 C 70 50, 90 20, 110 30 C 120 35, 130 15, 135 25\" fill=\"none\" stroke=\"%231e3a8a\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "qrPath": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOoAAADqCAYAAACslNlOAAAAAklEQVR4AewaftIAAAiESURBVO3BQW4kupIEwXCi7n9lH2HW2QsCLCj1fpjhj1TVaidVtd5JVa13UlXrnVTVeidVtd4n/wDkL1DzApCJmheA3FBzA8hEzQTIRM0NIBM1N4BM1EyATNRMgPwFaiYnVbXeSVWtd1JV651U1XonVbXeJ5fU/AYgN4DcUPMCkG8C8k1AJmomaiZAJmo2UfMbgNw4qar1TqpqvZOqWu+kqtY7qar1PnkEyAtqXlBzA8hEzQTIDTXfpOaGmgmQCZCJmomavwzIC2peOKmq9U6qar2TqlrvpKrWO6mq9T6p/6dmAuSGmheA3AAyUTMB8gKQG2omam6o+V9yUlXrnVTVeidVtd5JVa13UlXrffI/BshEzUTNDSATNTfUTIB8k5oJkBtqJkAmaiZAbqj5LzqpqvVOqmq9k6pa76Sq1jupqvU+eUTNJkBeADJR8wKQG2puAPkmNS8A2UTNJidVtd5JVa13UlXrnVTVeidVtd4nl4D8ZWomQCZqJkAmaiZAJmomQG4AmaiZAPkmIBM1EyATNRMgLwD5C06qar2TqlrvpKrWO6mq9U6qar1P/kFNvaNmAuQGkImaCZCJmhtqJkAmar5JzQ01f9lJVa13UlXrnVTVeidVtd5JVa33yS8B8k1qbqiZAHkByETNBMgNIBM1EyATNS8A2QTIDTUvAJmouXFSVeudVNV6J1W13klVrXdSVevhj3wRkImaCZCJmhtAXlBzA8hvUPNNQCZqbgCZqLkB5Deo+Q0nVbXeSVWtd1JV651U1XonVbXeJ48AuQFkomYC5IaabwIyUfNNQH6Dmr9MzQTIRM0EyAtqbpxU1XonVbXeSVWtd1JV651U1Xr4IxeATNRMgEzU/AVAXlAzAXJDzQTIRM0EyA01N4BM1HwTkImaF4DcUDMBMlEzOamq9U6qar2TqlrvpKrWO6mq9T75ByATNRMgEzUTIC+oeQHIRM0EyETNBMgNNRMg36TmBpCJmgmQF9RM1EyATNRMgEzU3ADywklVrXdSVeudVNV6J1W13klVrffJJSDfpOYFIDfUTIBM1PwFQCZqbgD5y9RMgEzU3AByQ82Nk6pa76Sq1jupqvVOqmq9k6pa75NfouYGkBtqbgB5AchEzQTIbwByQ80EyATIRM0LQCZqJkBuAHlBzQsnVbXeSVWtd1JV651U1XonVbXeJ5fUvABkomai5gaQiZqJmt+gZgJkouYFIBM1lai5AeSbTqpqvZOqWu+kqtY7qar1TqpqvU8uAZmomQC5AeQ3APkmIBM1EzUTIBM1v0HNNwGZqJkAmaiZALkB5AUgEzWTk6pa76Sq1jupqvVOqmq9k6paD3/kASATNTeATNS8AOQFNTeATNT8BUA2UXMDyETNDSATNd90UlXrnVTVeidVtd5JVa13UlXrffKImhtAbgC5oeaGmheAvABkomYC5C9QMwFyA8gNNRMgf8FJVa13UlXrnVTVeidVtd5JVa2HP/JFQF5QcwPIC2puAPkNal4AMlHzG4D8BjUTIC+ouXFSVeudVNV6J1W13klVrXdSVevhjzwAZKJmAmQTNd8E5IaabwIyUXMDyETNBMgNNS8Amah5AcgLaiYnVbXeSVWtd1JV651U1XonVbXeJ5eATNR8k5obQCZqXgDygpobQG6omaiZAJmomaiZAJmouQHkhpoXgNxQcwPIjZOqWu+kqtY7qar1TqpqvZOqWg9/5A8AMlFzA8g3qfkLgNxQMwHyTWpeADJRcwPIRM0EyETNjZOqWu+kqtY7qar1TqpqvZOqWu+TfwByQ80NIBM1EzUTIBM1EzXfBOSb1NwA8gKQiZoJkBtqXgByA8hEzSYnVbXeSVWtd1JV651U1XonVbXeJ48Amai5AeSGmgmQiZobQF5QMwEyUXMDyAtqJkA2AXJDzQTIBMgLaiZAJmomJ1W13klVrXdSVeudVNV6J1W13ieX1EyA3FAzATJRMwEyUXMDyAtqJkAmam4AuaFmAuSGmhtqJkAmQCZqJmpuAJmoeQHIN51U1XonVbXeSVWtd1JV651U1Xqf/IOaG2omQG6omQCZqLkBZKLmBpBvAnJDzQtAJmpeUHMDyETNBMhEzQ0gL6h54aSq1jupqvVOqmq9k6pa76Sq1sMf+QVAbqh5AchvUHMDyDepmQC5oWYCZBM1EyCbqJmcVNV6J1W13klVrXdSVeudVNV6n/wDkBtqJkBuqJkAuaFmouYFIC8AmaiZAPkNaiZAvknNBMgNIC+ouQHkhZOqWu+kqtY7qar1TqpqvZOqWg9/5D8IyA01vwHIRM0EyETNBMgNNd8E5JvUvADkhpoJkImaGydVtd5JVa13UlXrnVTVeidVtd4n/wDkL1BzQ80EyETNBMhEzQTIRM0NNTfU/AYgL6iZALkBZKLmBSA3gEzUTE6qar2TqlrvpKrWO6mq9U6qar1PLqn5DUC+Sc0NNTfUfBOQF9RMgNxQcwPIN6l5Qc0EyETNBMiNk6pa76Sq1jupqvVOqmq9k6pa75NHgLyg5puATNS8AGSiZgJkouYFNRMgEyA31LygZgLkBpBvAnIDyAsnVbXeSVWtd1JV651U1XonVbXeJ/9RaiZAbgCZqNlEzTepuQFkomYC5IaaF4BM1EyA3FAzAXLjpKrWO6mq9U6qar2TqlrvpKrW++R/jJoJkE2A3FBzQ80LQF5QcwPIRM1vUDMBMlFz46Sq1jupqvVOqmq9k6pa76Sq1vvkETV/AZAXgEzU3FAzAfICkBtqJkBuqHkByA0gEzUTNRMgEzW/4aSq1jupqvVOqmq9k6pa76Sq1vvkEpD/IjUTIDeA3FDzApCJmhfUvADkhpoXgEzU/AYgEzWTk6pa76Sq1jupqvVOqmq9k6paD3+kqlY7qar1TqpqvZOqWu+kqtY7qar1/g+b557+MAYGngAAAABJRU5ErkJggg==",
+      "status": "Approved",
+      "createdAt": "2026-05-26T06:40:54.755Z",
+      "address": "#452, 3rd Stage, 4th Block, Gokulam, Mysuru - 570002",
+      "qrTargetUrl": "http://127.0.0.1:3000/verify/RVN26CS002"
+    },
+    {
+      "id": "std-3",
+      "usn": "RVN26CS003",
+      "fullName": "Amol",
+      "department": "Computer Science & Engineering",
+      "role": "student",
+      "email": "amol@edu.in",
+      "phone": "+91 9876543212",
+      "photoPath": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "studentSignaturePath": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"150\" height=\"60\" viewBox=\"0 0 150 60\"><path d=\"M 15 35 C 35 15, 45, 45, 65 30 C 75 15, 95 50, 115 25 C 125 15, 135 30, 140 25\" fill=\"none\" stroke=\"%231e3a8a\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "qrPath": "data:image/png;base64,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",
+      "status": "Approved",
+      "createdAt": "2026-05-29T15:42:00.000Z",
+      "address": "#124, 2nd Main, Gokulam 3rd Stage, Mysuru - 570002",
+      "bloodGroup": "B+",
+      "guardianName": "Suresh Kumar",
+      "relationType": "S/o",
+      "qrTargetUrl": "http://127.0.0.1:3000/verify/RVN26CS003"
+    }
+  ],
+  "generatedCards": [
+    {
+      "id": "card-1",
+      "studentId": "std-1",
+      "pdfPath": null,
+      "printStatus": "Printed",
+      "generatedAt": "2026-05-26T11:11:19.340Z"
+    },
+    {
+      "id": "card-1779788666221-ugohx",
+      "studentId": "std-2",
+      "pdfPath": null,
+      "printStatus": "Printed",
+      "generatedAt": "2026-05-29T15:52:37.762Z"
+    },
+    {
+      "id": "card-1780069717497-ugpdm",
+      "studentId": "std-3",
+      "pdfPath": null,
+      "printStatus": "Printed",
+      "generatedAt": "2026-05-29T15:48:37.497Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-1780069957766-svr7",
+      "description": "Generated official ID Card for \"Dr. Robert Vance\" (RVN26CS002)",
+      "timestamp": "2026-05-29T15:52:37.766Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1780069732504-q25n",
+      "description": "Successfully printed ID Card for \"Amol\"",
+      "timestamp": "2026-05-29T15:48:52.504Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1780069717502-bh71",
+      "description": "Generated official ID Card for \"Amol\" (RVN26CS003)",
+      "timestamp": "2026-05-29T15:48:37.502Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1780069715313-qpr5",
+      "description": "Updated info for \"Amol\" (RVN26CS003)",
+      "timestamp": "2026-05-29T15:48:35.313Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1780069561183-s3sg",
+      "description": "Updated info for \"Amol\" (RVN26CS003)",
+      "timestamp": "2026-05-29T15:46:01.183Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1780069558510-nvpb",
+      "description": "Updated info for \"Amol\" (RVN26CS003)",
+      "timestamp": "2026-05-29T15:45:58.510Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1780069533307-2t7r",
+      "description": "Updated info for \"Amol\" (RVN26CS003)",
+      "timestamp": "2026-05-29T15:45:33.307Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1780069460896-55iu",
+      "description": "Updated info for \"Amol\" (RVN26CS003)",
+      "timestamp": "2026-05-29T15:44:20.896Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1780067335699-ugub",
+      "description": "Administrator \"admin\" logged in successfully",
+      "timestamp": "2026-05-29T15:08:55.699Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1779793955838-i0e3",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T11:12:35.838Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779793919419-9yvz",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T11:11:59.419Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779793879341-budg",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T11:11:19.341Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779793833404-i0fd",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T11:10:33.404Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791860724-ps6a",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:37:40.724Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791846741-jogw",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:37:26.741Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791832778-xi81",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T10:37:12.778Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791587017-n9ix",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:33:07.017Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791551744-5f8h",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:32:31.744Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791520549-zfak",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:32:00.549Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791500081-404f",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:31:40.081Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791301133-dihl",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:28:21.133Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779791240354-2t6a",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T10:27:20.354Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779790872746-lp33",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T10:21:12.746Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779790641929-4sl9",
+      "description": "Generated official ID Card for \"Dr. Robert Vance\" (RVN26CS002)",
+      "timestamp": "2026-05-26T10:17:21.929Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779790486323-orkf",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T10:14:46.323Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779790111316-za02",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T10:08:31.316Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779790016016-sq22",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T10:06:56.016Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779789351704-mc82",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:55:51.704Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779789292769-4see",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:54:52.769Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779789215293-vtkz",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:53:35.293Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779789045916-n3hf",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:50:45.917Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779789031356-ub9d",
+      "description": "Administrator \"admin\" logged in successfully",
+      "timestamp": "2026-05-26T09:50:31.356Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1779788872928-cfjt",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:47:52.928Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779788687768-boa3",
+      "description": "Updated info for \"Dr. Robert Vance\" (RVN26CS002)",
+      "timestamp": "2026-05-26T09:44:47.768Z",
+      "type": "info"
+    },
+    {
+      "id": "log-1779788666223-jbpa",
+      "description": "Successfully printed ID Card for \"Dr. Robert Vance\"",
+      "timestamp": "2026-05-26T09:44:26.223Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779788666192-2bo7",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T09:44:26.192Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779788075600-p6rz",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:34:35.600Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779787145321-geft",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:19:05.321Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779786305364-hjxu",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:05:05.364Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779786004294-zdfd",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T09:00:04.295Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779785369486-lxc1",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T08:49:29.486Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779784469935-3kw5",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T08:34:29.935Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779784344357-qnti",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T08:32:24.357Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779781829676-9v5r",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T07:50:29.676Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779781809664-c3fg",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T07:50:09.664Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779781509723-6mwc",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T07:45:09.723Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779780669651-6ie8",
+      "description": "Successfully printed ID Card for \"Sarah Connor\"",
+      "timestamp": "2026-05-26T07:31:09.651Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779780650814-jyl2",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T07:30:50.814Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779780499635-8xpu",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T07:28:19.635Z",
+      "type": "success"
+    },
+    {
+      "id": "log-1779780197008-u8qv",
+      "description": "Generated official ID Card for \"Sarah Connor\" (RVN26CS001)",
+      "timestamp": "2026-05-26T07:23:17.008Z",
+      "type": "success"
+    }
+  ],
+  "principalSignature": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"150\" height=\"60\" viewBox=\"0 0 150 60\"><path d=\"M 10 35 C 30 10, 40 40, 50 20 C 65 -5, 75 55, 90 30 C 110 5, 120 45, 140 25\" fill=\"none\" stroke=\"%230284c7\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"15\" y=\"55\" font-family=\"Brush Script MT, cursive, sans-serif\" font-size=\"14\" fill=\"%230369a1\" font-weight=\"bold\">Principal Office</text></svg>"
+}

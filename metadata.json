@@ -1,0 +1,6 @@
+{
+  "name": "Smart Permanent ID Card Generation & Verification System",
+  "description": "An advanced full-stack ID card generation and verification platform featuring profile uploads, QR code auto-generation, principal and student signature integration, high-fidelity PDF export, and a responsive verification portal.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
